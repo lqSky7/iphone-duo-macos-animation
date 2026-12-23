@@ -117,3 +117,7 @@ The menu bar icon shows your current lid status. **Settings** lets you customize
 ## Credits and Acknowledgements
 
 - **Lid Angle Sensor**: inspired by the hardware reverse-engineering documented in [samhenrigold/LidAngleSensor](https://github.com/samhenrigold/LidAngleSensor) by [@samhenrigold](https://github.com/samhenrigold).
+
+## License
+
+Original work covered by the [license scope](LICENSE-SCOPE.md) is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE), a source-available license. Existing third-party rights and notices are preserved.
